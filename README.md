@@ -1,5 +1,6 @@
 <p align="center">
-Google Cloud Platform — Metadata-Managed SSH Keys (Project-Level)
+  Google Cloud Platform — Metadata-Managed SSH Keys (Project-Level)
+</p>
 
 > **Goal:** Understand how SSH access works in Google Cloud, focusing on **metadata-managed SSH connections at the project level**.  
 > This mechanism allows you to temporarily grant access to VM instances **without manually managing SSH keys**.
